@@ -1,0 +1,16 @@
+{
+  "name": "danielverse-lexicon-mcp",
+  "version": "1.0.0",
+  "description": "Free offline MCP server: 20,000-entry rewritten English lexicon lookup, IPA, synonyms, idiom check, wording-risk scan, brand pre-screen. No API key. WordNet-rewritten data, no Oxford content.",
+  "author": "Chenghan Yang (DanielVerse)",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": { "danielverse-lexicon-mcp": "index.js" },
+  "mcpName": "io.github.danielpanda19960118/danielverse-lexicon-mcp",
+  "homepage": "https://danielverse-store.pages.dev/dictionary-mcp",
+  "repository": { "type": "git", "url": "https://github.com/danielpanda19960118/danielverse-lexicon-mcp.git" },
+  "keywords": ["mcp","model-context-protocol","dictionary","lexicon","english","vocabulary","ipa","pronunciation","synonyms","idioms"],
+  "engines": { "node": ">=18" },
+  "files": ["index.js","lib/core.js","lib/lexicon.js","data/lexicon-20000.csv.gz","README.md","LICENSE","LICENCES.md","server.json","glama.json"],
+  "scripts": { "start": "node index.js", "test": "node --test test/server.test.js" }
+}

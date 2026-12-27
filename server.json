@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.danielpanda19960118/danielverse-lexicon-mcp",
+  "title": "DanielVerse Lexicon — 20,000-Entry English Dictionary MCP",
+  "description": "Offline dictionary lookup, IPA, synonyms, idiom check, wording-risk and brand pre-screen over a bundled 20,000-entry rewritten lexicon. No API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://danielverse-store.pages.dev/dictionary-mcp",
+  "repository": { "source": "github", "url": "https://github.com/danielpanda19960118/danielverse-lexicon-mcp" },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "danielverse-lexicon-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
